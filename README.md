@@ -37,4 +37,5 @@ The highest infection rate for any country was about 17% of its population.
 **Files**
 
 Covid_Analysis_Project.sql: all the queries
+
 Dashboard 2.png: screenshot of the dashboard
