@@ -25,10 +25,12 @@ as PercentPopulationInfected from covid_deaths
 
 -- Showing Countries With The Hight Deaths Count Per Population 
 
-select location, MAX(total_deaths) 
+select location, sum(total_deaths) 
 AS TotalDeathCount 
 from covid_deaths 
-where continent is not null group by location order by TotalDeathCount desc;
+where continent is not null and location not in ('World', 'European Union', 'International')
+Group by location
+order by TotalDeathCount desc;
 
 -- Breaking Things Down By Continent 
 
