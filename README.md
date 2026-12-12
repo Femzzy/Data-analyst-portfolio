@@ -4,7 +4,7 @@
 # COVID-19 Data Analysis (MySQL + Tableau)
 I took COVID-19 case and death data, loaded it into MySQL, and wrote queries to answer a few basic questions. I then built a Tableau dashboard from the results.
 
-Dashboard: View on Tableau Public
+[![COVID-19 dashboard](dashboard.png)](https://public.tableau.com/views/covidanalysis_17970977990930/Dashboard2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 **What I looked at**
