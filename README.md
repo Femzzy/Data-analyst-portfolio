@@ -25,3 +25,16 @@ Exported the results as CSVs and built the dashboard in Tableau Public.
 **SQL used**
 
 GROUP BY, MAX and SUM, calculated columns (death percentage, percent of population infected), WHERE filters, and ORDER BY. I filtered out rows where continent is empty, because those are regional totals like "World" and would double count.
+
+
+**A few results**
+
+
+Global totals in the dataset: about 150.6 million cases and 3.18 million deaths, a death percentage of 2.11%.
+The highest infection rate for any country was about 17% of its population.
+
+
+**Files**
+
+Covid_Analysis_Project.sql: all the queries
+Dashboard 2.png: screenshot of the dashboard
